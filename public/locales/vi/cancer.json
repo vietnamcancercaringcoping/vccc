@@ -1,0 +1,50 @@
+{
+"greeting": "Các gia đình tại Việt Nam đã cho chúng tôi biết rằng việc hiểu về ung thư và các phương pháp điều trị ung thư đôi khi có thể khó khăn. Hãy đọc bên dưới để tìm hiểu thêm…",
+"what_is_cancer_title": "Ung thư là gì?",
+"what_is_cancer_list_1": "Ung thư là một căn bệnh của các tế bào.",
+"what_is_cancer_list_2": "Tế bào là những đơn vị cơ bản cấu tạo nên cơ thể con người.",
+"what_is_cancer_list_3": "Cơ thể chúng ta được tạo thành từ nhiều loại tế bào khác nhau.",
+"what_is_cancer_list_4": "Các tế bào bất thường tập hợp lại và hình thành một khối gọi là khối u.",
+"what_is_cancer_list_5": "Có hai loại khối u:",
+"what_is_cancer_list_5_benign": "Khối u lành tính không phải ung thư. Chúng không lan sang các bộ phận khác của cơ thể.",
+"what_is_cancer_list_5_malignant": "Khối u ác tính là ung thư. Chúng có thể lan sang các bộ phận khác của cơ thể.",
+"common_cancer_types_title": "Các loại ung thư phổ biến và nguyên nhân",
+"sex_female": "Nữ",
+"sex_male": "Nam",
+"loading_model_tag": "Đang tải mô hình…",
+"hover_instructions": "Di chuột để làm nổi bật một vùng cơ thể. Nhấp vào vùng đó để xem các loại ung thư liên quan và nguyên nhân phổ biến.",
+"clear_selection_button": "Xóa lựa chọn",
+"no_info_for_region": "Chưa có thông tin cho vùng này…",
+"diagnosis_title": "Chẩn đoán",
+"select_device_instructions": "Chọn thiết bị khác từ danh sách. Xoay và phóng to thiết bị để khám phá cấu trúc của nó.",
+"loading_tag": "Đang tải…",
+"misconceptions_title": "Những hiểu lầm phổ biến về ung thư",
+"misconceptions_note": "Có nhiều hiểu lầm về ung thư có thể khiến bạn bối rối hơn. Dưới đây là một số hiểu lầm phổ biến mà bạn có thể nghe thấy tại Việt Nam.",
+"instruments": {
+"ct": {
+"description": "Máy quét CT/PET",
+"full_name": "Chụp cắt lớp vi tính (CT)",
+"note": "CT sử dụng tia X và máy tính để tạo ra hình ảnh chi tiết theo lát cắt của cơ thể. Kỹ thuật này giúp phát hiện khối u, đánh giá kích thước, vị trí và mức độ lan rộng của ung thư sang các cơ quan khác. CT thường được sử dụng để chẩn đoán ung thư phổi, gan và tuyến tụy, và theo dõi phản ứng điều trị."
+},
+"mammography": {
+"description": "Chụp nhũ ảnh",
+"full_name": "Chụp nhũ ảnh",
+"note": "Chụp nhũ ảnh là kỹ thuật X-quang chuyên biệt cho tuyến vú, giúp phát hiện các khối u nhỏ hoặc vi canxi hóa có thể báo hiệu ung thư vú. Đây là xét nghiệm sàng lọc quan trọng có thể phát hiện ung thư vú trước khi có triệu chứng lâm sàng."
+},
+"mri": {
+"description": "MRI (Chụp cộng hưởng từ)",
+"full_name": "Chụp cộng hưởng từ (MRI)",
+"note": "MRI sử dụng từ trường mạnh và sóng radio để tạo hình ảnh chi tiết của các mô mềm trong cơ thể mà không dùng tia X. MRI rất hữu ích để đánh giá não, tủy sống, vú, tuyến tiền liệt và các mô mềm khác. Nó giúp xác định ranh giới khối u và mối quan hệ với các mô xung quanh."
+},
+"ultrasound": {
+"description": "Siêu âm",
+"full_name": "Siêu âm",
+"note": "Siêu âm sử dụng sóng âm tần số cao để tạo hình ảnh các cơ quan bên trong. An toàn, không đau và không dùng bức xạ ion hóa. Siêu âm được sử dụng để phát hiện khối u ở gan, buồng trứng, tuyến giáp hoặc vú, và hướng dẫn sinh thiết để lấy mẫu mô."
+},
+"xray": {
+"description": "X‑quang",
+"full_name": "Chụp X-quang",
+"note": "X-quang là kỹ thuật hình ảnh phổ biến sử dụng tia X để quan sát cấu trúc bên trong, đặc biệt là xương và phổi. Trong chẩn đoán ung thư, X-quang giúp phát hiện bất thường như khối u phổi, gãy xương do di căn, hoặc thay đổi cấu trúc xương."
+}
+}
+}

@@ -1,0 +1,23 @@
+{
+  "title": "Về Chúng Tôi",
+  "cards": [
+    {
+      "key": "QUB",
+      "title": "Đại học Queen's Belfast",
+      "description": "Một trong những trường đại học hàng đầu tại Vương quốc Anh và Ireland với truyền thống và lịch sử đáng kính. Thành lập năm 1845 với tên Queen's College Belfast, trở thành đại học độc lập vào năm 1908. Hiện nay, được xếp hạng trong top 200 trường đại học trên thế giới và là thành viên của Russell Group, kết hợp xuất sắc trong nghiên cứu và giáo dục với triết lý lấy sinh viên làm trung tâm (QS University Rankings 2026).",
+      "imagePath": "/images/logos/queens.jpeg"
+    },
+    {
+      "key": "HUPH",
+      "title": "Đại học Y tế Công cộng Hà Nội",
+      "description": "Đại học Y tế Công cộng Hà Nội là một trường đại học tại Việt Nam chuyên về đào tạo và nghiên cứu về Y tế công cộng. Thành lập năm 2001, tọa lạc tại đường Thăng, phường Đồng Ngạc, Hà Nội.",
+      "imagePath": "/images/logos/hanoi.jpeg"
+    },
+    {
+      "key": "GFC",
+      "title": "Global Focus on Cancer",
+      "description": "Global Focus on Cancer (GFC) thúc đẩy sự công bằng trong chăm sóc ung thư bằng cách đặt trải nghiệm thực tế của những người bị ảnh hưởng lên trung tâm và xây dựng năng lực trong hỗ trợ tâm lý, vận động, giáo dục và củng cố hệ thống y tế. Sứ mệnh của chúng tôi là giảm kỳ thị, thúc đẩy chăm sóc đúng lúc, và mở rộng tiếp cận các hỗ trợ phù hợp về văn hóa và nhân văn, đặc biệt ở các nước thu nhập thấp và trung bình (LMICs) nơi nguồn lực hạn chế và nhu cầu cao.",
+      "imagePath": "/images/logos/global.jpeg"
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+    "greeting": "Families in Vietnam have told us that understanding cancer and cancer treatments can sometimes be difficult. Read below to learn more…",
+    "what_is_cancer_title": "What Is Cancer?",
+    "what_is_cancer_list_1": "Cancer is a disease of the cells.",
+    "what_is_cancer_list_2": "Cells are the basic building blocks of the human body.",
+    "what_is_cancer_list_3": "Our bodies are made of many different types of cells.",
+    "what_is_cancer_list_4": "Abnormal cells group together and form a lump called a tumor.",
+    "what_is_cancer_list_5": "There are two kinds of tumors:",
+    "what_is_cancer_list_5_benign": "Benign tumors are not cancer. They do not spread to other parts of the body.",
+    "what_is_cancer_list_5_malignant": "Malignant tumors are cancer. They can spread to other parts of the body.",
+    "common_cancer_types_title": "Common Cancer Types and Causes",
+    "sex_female": "Female",
+    "sex_male": "Male",
+    "loading_model_tag": "Loading model…",
+    "hover_instructions": "Hover to highlight a body region. Click a region to see related cancer types and common causes.",
+    "clear_selection_button": "Clear selection",
+    "no_info_for_region": "No information for this region yet…",
+    "diagnosis_title": "Diagnosis",
+    "select_device_instructions": "Select another device from the list provided. Rotate and zoom the device to explore its structure.",
+    "loading_tag": "Loading…",
+    "misconceptions_title": "Common Misconceptions About Cancer",
+    "misconceptions_note": "There are many misconceptions about cancer that can leave you more confused. Below are some common misconceptions you may hear in Vietnam.",
+    "instruments": {
+        "ct": {
+            "description": "CT/PET scanner",
+            "full_name": "Computed Tomography (CT)",
+            "note": "CT uses X-rays and a computer to create detailed cross-sectional images of the body. This technique helps detect tumors, evaluate their size, location, and how far the cancer has spread to other organs. CT is commonly used to diagnose cancers of the lungs, liver, and pancreas, and to monitor treatment response."
+        },
+        "mammography": {
+            "description": "Mammography",
+            "full_name": "Mammography",
+            "note": "Mammography is a specialized X-ray technique for the breast, helping detect small lumps or microcalcifications that may indicate breast cancer. It is an important screening test that can detect breast cancer before clinical symptoms appear."
+        },
+        "mri": {
+            "description": "MRI (Magnetic Resonance Imaging)",
+            "full_name": "Magnetic Resonance Imaging (MRI)",
+            "note": "MRI uses a strong magnetic field and radio waves to create detailed images of soft tissues in the body without using X-rays. MRI is very useful for evaluating the brain, spinal cord, breasts, prostate, and other soft tissues. It helps define tumor boundaries and their relationship with surrounding tissues."
+        },
+        "ultrasound": {
+            "description": "Ultrasound",
+            "full_name": "Ultrasound",
+            "note": "Ultrasound uses high-frequency sound waves to produce images of internal organs. It is safe, painless, and does not use ionizing radiation. Ultrasound is used to detect tumors in the liver, ovaries, thyroid, or breast, and to guide biopsies for tissue sampling."
+        },
+        "xray": {
+            "description": "X‑ray",
+            "full_name": "X-Ray Imaging",
+            "note": "X-ray is a common imaging technique that uses X-rays to visualize internal structures, particularly bones and lungs. In cancer diagnosis, X-rays help detect abnormalities such as lung masses, bone fractures due to metastasis, or bone structure changes."
+        }
+    },
+    "cancer_types": {
+        "Head": "Head",
+        "Chest": "Chest",
+        "Abdomen": "Abdomen",
+        "Pelvis": "Pelvis",
+        "Left Arm": "Left Arm",
+        "Right Arm": "Right Arm",
+        "Left Leg": "Left Leg",
+        "Right Leg": "Right Leg",
+        "shared": {
+            "Head": [
+                {
+                    "name": "Brain tumor (primary or metastatic)",
+                    "note": "Symptoms include persistent headache, nausea, vomiting, seizures, weakness or numbness on one side of the body, changes in personality or memory, and vision loss. Metastatic tumors often originate from the lungs, breast, or melanoma."
+                },
+                {
+                    "name": "Head and neck cancer (mouth, throat, larynx, nasal sinuses)",
+                    "note": "Often related to smoking, alcohol consumption, and HPV infection. Symptoms may include persistent hoarseness, non-healing mouth ulcers, difficulty swallowing, chronic sore throat, or neck lumps."
+                }
+            ],
+            "Chest": [
+                {
+                    "name": "Lung cancer",
+                    "note": "One of the most common cancers. High risk in smokers and those exposed to asbestos or air pollution. Symptoms: persistent cough, coughing up blood, shortness of breath, chest pain, weight loss, fatigue. Low-dose CT screening is recommended for high-risk groups."
+                }
+            ],
+            "Abdomen": [
+                {
+                    "name": "Colorectal cancer",
+                    "note": "Can be prevented and detected early through colonoscopy or stool occult blood tests. Symptoms include rectal bleeding, changes in bowel habits (diarrhea or constipation), abdominal pain, weight loss, and unexplained anemia."
+                },
+                {
+                    "name": "Liver cancer",
+                    "note": "Common in people with chronic hepatitis B or C or cirrhosis. Signs: jaundice, fatigue, weight loss, pain or fullness in the right upper abdomen, or abdominal swelling from ascites. Regular ultrasound and AFP testing aid early detection."
+                },
+                {
+                    "name": "Pancreatic cancer",
+                    "note": "Usually diagnosed late due to vague symptoms. Higher risk in smokers, those with chronic pancreatitis, obesity, or family history. Symptoms: jaundice, back or abdominal pain, loss of appetite, rapid weight loss."
+                }
+            ],
+            "Pelvis": [
+                {
+                    "name": "Bladder cancer",
+                    "note": "Typical symptom is blood in urine (sometimes painless). Other symptoms: urgency, frequent urination, lower abdominal pain. Smoking is the main risk factor."
+                },
+                {
+                    "name": "Rectal cancer",
+                    "note": "Part of the colorectal cancer spectrum, with symptoms such as rectal bleeding, altered stool, a feeling of incomplete evacuation, and weight loss."
+                }
+            ],
+            "LeftArm": [
+                {
+                    "name": "Soft tissue sarcoma in the left arm",
+                    "note": "A rare cancer of connective tissue (muscle, fat, blood vessels, nerves). Symptoms: painless lump that gradually enlarges. Diagnosed by MRI and biopsy."
+                }
+            ],
+            "RightArm": [
+                {
+                    "name": "Soft tissue sarcoma in the right arm",
+                    "note": "Similar to the left arm — a malignant tumor of soft tissue. Early detection and complete surgical removal are important, sometimes combined with radiation or chemotherapy depending on histology."
+                }
+            ],
+            "LeftLeg": [
+                {
+                    "name": "Soft tissue/bone sarcoma in the left leg",
+                    "note": "Includes Ewing’s sarcoma and osteosarcoma, often in young patients. Symptoms: bone pain, swelling, limited movement. Diagnosed via X-ray and biopsy."
+                }
+            ],
+            "RightLeg": [
+                {
+                    "name": "Soft tissue/bone sarcoma in the right leg",
+                    "note": "Similar to the left leg — may be osteosarcoma or Ewing’s sarcoma. Treatment often combines surgery, chemotherapy, and radiotherapy."
+                }
+            ]
+        },
+        "male": {
+            "Chest": [
+                {
+                    "name": "Male breast cancer (rare)",
+                    "note": "Accounts for a small percentage but can be dangerous. Signs: painless lump in the breast, possibly nipple retraction or discharge. Risk increases with BRCA2 mutation or family history."
+                }
+            ],
+            "Pelvis": [
+                {
+                    "name": "Prostate cancer",
+                    "note": "Discuss PSA testing based on age and risk factors. Symptoms can include difficulty urinating, frequent urination, or nocturia, but sometimes there are no symptoms. Progresses slowly in many cases but can spread to bones if detected late."
+                }
+            ],
+            "Head": [],
+            "Abdomen": [],
+            "LeftArm": [],
+            "RightArm": [],
+            "LeftLeg": [],
+            "RightLeg": []
+        },
+        "female": {
+            "Chest": [
+                {
+                    "name": "Breast cancer",
+                    "note": "The most common cancer in women. Screening by mammography according to age and risk. Signs: hard painless lump, skin changes, nipple retraction or discharge. Self-examination helps early detection."
+                }
+            ],
+            "Pelvis": [
+                {
+                    "name": "Cervical cancer",
+                    "note": "Effectively preventable with HPV vaccination and regular screening (Pap smear, HPV test). Symptoms may include postcoital bleeding or abnormal vaginal discharge."
+                },
+                {
+                    "name": "Ovarian cancer",
+                    "note": "Often asymptomatic in early stages. May cause bloating, gas, weight loss, or frequent urination. Family BRCA1/2 mutations increase risk."
+                },
+                {
+                    "name": "Endometrial cancer",
+                    "note": "Characteristic sign: vaginal bleeding after menopause. Risk increases in obese women, those with infertility history, or long-term unopposed estrogen use."
+                }
+            ],
+            "Head": [],
+            "Abdomen": [],
+            "LeftArm": [],
+            "RightArm": [],
+            "LeftLeg": [],
+            "RightLeg": []
+        }
+    }
+}

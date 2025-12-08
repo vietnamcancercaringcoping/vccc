@@ -1,26 +1,12 @@
 import { useEffect, useRef, useState } from 'react';
+import { useTranslation } from 'react-i18next';
 import * as THREE from 'three';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import Reveal from './Reveal.jsx';
 import SlidingCards from './SlidingCards.jsx';
 
-import { cancer_info } from './information/cancer-info.js';
-import { instrument_info } from './information/instrument-info.js';
 
-// Friendly names for body regions shown in the sidebar
-const translation_of_types = {
-  'Head': 'Head',
-  'Chest': 'Chest',
-  'Abdomen': 'Abdomen',
-  'Pelvis': 'Pelvis',
-  'Left Arm': 'Left Arm',
-  'Right Arm': 'Right Arm',
-  'Left Leg': 'Left Leg',
-  'Right Leg': 'Right Leg',
-}
-
-// Tag meshes in the GLB with a region so we can highlight and query info
 function applyRegionTags(gltfScene) {
   const REGION_RULES = [
     { region: 'Head', includes: ['head', 'skull', 'face'] },
@@ -47,15 +33,22 @@ function applyRegionTags(gltfScene) {
   });
 }
 
-// Merge shared and sex-specific info for a region
-function getInfoFor(sex, region) {
-  return [
-    ...(cancer_info.shared[region] || []),
-    ...((cancer_info[sex] && cancer_info[sex][region]) || [])
-  ];
-}
-
 export default function Cancer() {
+  const { t } = useTranslation('cancer'); 
+  const getInfoFor = (sex, region) => {
+    const shared = t(`cancer_types.shared.${region}`, { returnObjects: true }) || [];
+    const sexSpecific = t(`cancer_types.${sex}.${region}`, { returnObjects: true }) || [];
+    return [
+      ...shared,
+      ...sexSpecific
+    ];
+  };
+
+  const getInstrumentInfo = (instKey) => {
+      const info = t(`instruments.${instKey.toLowerCase()}`, { returnObjects: true });
+      return info ? [{ description: info.full_name, note: info.note }] : [];
+  };
+
 
   const base = import.meta.env.BASE_URL || '/'; // to work locally and on GitHub Pages
 
@@ -84,6 +77,8 @@ export default function Cancer() {
   useEffect(() => {
     const container = bodyRef.current;
     if (!container) return;
+
+    // ... (THREE.js and WebGL setup remains the same) ...
 
     // scene, camera, renderer setup
     const scene = new THREE.Scene();
@@ -219,6 +214,8 @@ export default function Cancer() {
       const region = lastHighlighted.mesh.userData.region;
       if (!region) return;
       const currentSex = sexRef.current; // get current sex for correct descriptions
+      
+      // Get the info using the new i18n data structure
       const items = getInfoFor(currentSex, region);
       setSelected({ region, items });
     }
@@ -260,7 +257,7 @@ export default function Cancer() {
       });
       if (renderer.domElement.parentNode === container) container.removeChild(renderer.domElement);
     };
-  }, []); // mount once
+  }, [t]); // Added 't' as dependency to ensure THREE.js setup can access latest translations if needed
 
   // reload model when sex changes
   useEffect(() => {
@@ -413,22 +410,24 @@ export default function Cancer() {
     loadInstRef.current?.(inst)
   }, [inst])
 
+
+  // --- RENDER FUNCTION (WITH I18N IMPLEMENTATION) ---
   return (
 
     <section className="section">
-      <h1>Families in Vietnam have told us that understanding cancer and cancer treatments can sometimes be difficult. Read below to learn more…</h1>
+      <h1>{t('greeting')}</h1>
       <Reveal dir='left' delay={3} style={{ marginTop: '1%', display: 'flex', flexFlow: 'row wrap', alignItems: 'stretch', justifyContent: 'center' }}>
         <div className="card" style={{ display: 'flex', flexFlow: 'column nowrap', alignItems: 'stretch', flex: 1, height: '45vh', minWidth: '350px', overflow: 'auto' }}>
-          <h2>What Is Cancer?</h2>
+          <h2>{t('what_is_cancer_title')}</h2>
           <ul>
-            <li>Cancer is a disease of the cells.</li>
-            <li>Cells are the basic building blocks of the human body.</li>
-            <li>Our bodies are made of many different types of cells.</li>
-            <li>Abnormal cells group together and form a lump called a tumor.</li>
-            <li>There are two kinds of tumors:
+            <li>{t('what_is_cancer_list_1')}</li>
+            <li>{t('what_is_cancer_list_2')}</li>
+            <li>{t('what_is_cancer_list_3')}</li>
+            <li>{t('what_is_cancer_list_4')}</li>
+            <li>{t('what_is_cancer_list_5')}
               <ul>
-                <li><strong>Benign tumors</strong> are not cancer. They do not spread to other parts of the body.</li>
-                <li><strong>Malignant tumors</strong> are cancer. They can spread to other parts of the body.</li>
+                <li><strong>{t('what_is_cancer_list_5_benign')}</strong></li>
+                <li><strong>{t('what_is_cancer_list_5_malignant')}</strong></li>
               </ul>
             </li>
           </ul>
@@ -441,7 +440,7 @@ export default function Cancer() {
       <Reveal dir="left" delay={2} style={{ marginTop: '1%', display: 'flex', flexFlow: 'row wrap', alignItems: 'stretch', justifyContent: 'center' }}>
         <div className="canvas-shell" ref={bodyRef} style={{ flex: 1, height: '65vh', minWidth: '350px' }} />
         <div className="card" style={{ flex: 1, display: 'flex', flexDirection: 'column', alignItems: 'stretch', justifyContent: 'stretch', height: '65vh', minWidth: '350px' }}>
-          <h2>Common Cancer Types and Causes</h2>
+          <h2>{t('common_cancer_types_title')}</h2>
           <div style={{ flex: 1, display: 'flex', alignItems: 'center' }}>
             <div role="group" aria-label="Choose body">
               <button
@@ -449,7 +448,7 @@ export default function Cancer() {
                 onClick={() => setSex('female')}
                 aria-pressed={sex === 'female'}
               >
-                Female
+                {t('sex_female')}
               </button>
               <button
                 className={`btn ${sex === 'male' ? '' : 'btn--outline'}`}
@@ -457,16 +456,16 @@ export default function Cancer() {
                 onClick={() => setSex('male')}
                 aria-pressed={sex === 'male'}
               >
-                Male
+                {t('sex_male')}
               </button>
             </div>
-            {loading && <span className="tag">Loading model…</span>}
+            {loading && <span className="tag">{t('loading_model_tag')}</span>}
           </div>
           <div style={{ flex: 5, overflow: 'auto' }}>
             {selected ? (
               <>
                 <h3 style={{ marginTop: 0 }}>
-                  {translation_of_types[selected.region.match(/[A-Z][a-z]+/g).join(' ')]} — {sex === 'female' ? 'Female' : 'Male'}
+                  {t(`cancer_types.${selected.region.match(/[A-Z][a-z]+/g).join(' ')}`)} — {sex === 'female' ? t('sex_female') : t('sex_male')}
                 </h3>
                 {selected.items.length ? (
                   <ul style={{ marginTop: '.5rem' }}>
@@ -477,15 +476,15 @@ export default function Cancer() {
                     ))}
                   </ul>
                 ) : (
-                  <p style={{ color: 'var(--muted)' }}>No information for this region yet…</p>
+                  <p style={{ color: 'var(--muted)' }}>{t('no_info_for_region')}</p>
                 )}
                 <button className="btn btn--outline" style={{ marginTop: '.75rem' }} onClick={() => setSelected(null)}>
-                  Clear selection
+                  {t('clear_selection_button')}
                 </button>
               </>
             ) : (
               <p style={{ margin: 0, color: 'var(--muted)' }}>
-                Hover to highlight a body region. Click a region to see related cancer types and common causes.
+                {t('hover_instructions')}
               </p>
             )}
           </div>
@@ -495,49 +494,49 @@ export default function Cancer() {
       <Reveal dir="right" delay={3} style={{ marginTop: '1%', display: 'flex', flexFlow: 'row wrap', alignItems: 'stretch', justifyContent: 'center' }}>
 
         <div className="card" style={{ display: 'flex', flexFlow: 'column wrap', alignItems: 'stretch', justifyContent: 'center', flex: 1, height: '65vh', minWidth: '350px' }}>
-          <h2>Diagnosis</h2>
+          <h2>{t('diagnosis_title')}</h2>
           <div style={{ flex: 1, display: 'flex', flexFlow: 'column nowrap', alignItems: 'stretch', justifyContent: 'stretch', overflow: 'auto' }}>
             <div style={{ display: 'flex', flexFlow: 'column wrap' }}>
               <button
                 className={`btn ${inst === 'ct' ? '' : 'btn--outline'}`}
                 onClick={() => setInst('ct')}
               >
-                CT/PET scanner
+                {t('instruments.ct.description')}
               </button>
               <button
                 className={`btn ${inst === 'mammography' ? '' : 'btn--outline'}`}
                 onClick={() => setInst('mammography')}
                 style={{ marginLeft: '.5rem' }}
               >
-                Mammography
+                {t('instruments.mammography.description')}
               </button>
               <button
                 className={`btn ${inst === 'mri' ? '' : 'btn--outline'}`}
                 onClick={() => setInst('mri')}
                 style={{ marginLeft: '.5rem' }}
               >
-                MRI (Magnetic Resonance Imaging)
+                {t('instruments.mri.description')}
               </button>
               <button
                 className={`btn ${inst === 'ultrasound' ? '' : 'btn--outline'}`}
                 onClick={() => setInst('ultrasound')}
                 style={{ marginLeft: '.5rem' }}
               >
-                Ultrasound
+                {t('instruments.ultrasound.description')}
               </button>
               <button
                 className={`btn ${inst === 'xray' ? '' : 'btn--outline'}`}
                 onClick={() => setInst('xray')}
                 style={{ marginLeft: '.5rem' }}
               >
-                X‑ray
+                {t('instruments.xray.description')}
               </button>
-              {loadingInst && <span className="tag" style={{ marginLeft: '.5rem' }}>Loading…</span>}
+              {loadingInst && <span className="tag" style={{ marginLeft: '.5rem' }}>{t('loading_tag')}</span>}
             </div>
             <p style={{ color: 'var(--muted)' }}>
-              Select another device from the list provided. Rotate and zoom the device to explore its structure.
+              {t('select_device_instructions')}
             </p>
-            {instrument_info[inst.toLowerCase()]?.map((info, idx) => (
+            {getInstrumentInfo(inst)?.map((info, idx) => (
               <p key={idx} style={{ marginTop: '.5rem' }}>
                 <strong>{info.description}</strong> — {info.note}
               </p>
@@ -554,8 +553,8 @@ export default function Cancer() {
           <iframe width="100%" height="100%" src="https://www.youtube.com/embed/TGRYL7ltvZA?si=KDDKCBi4HCCOT50C" title="YouTube video player" frameBorder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen></iframe>
         </div>
         <div className="card" style={{ display: 'flex', flexFlow: 'column nowrap', alignItems: 'stretch', flex: 1, height: '55vh', minWidth: '350px', overflow: 'auto' }}>
-          <h2>Common Misconceptions About Cancer</h2>
-          <p>There are many misconceptions about cancer that can leave you more confused. Below are some common misconceptions you may hear in Vietnam.</p>
+          <h2>{t('misconceptions_title')}</h2>
+          <p>{t('misconceptions_note')}</p>
           <div className="card" style={{ flex: 1, overflow: 'auto' }}>
             <SlidingCards />
           </div>

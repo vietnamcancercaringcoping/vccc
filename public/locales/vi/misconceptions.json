@@ -1,0 +1,36 @@
+{
+"misconceptions": [
+{
+"id": "a",
+"name": "\"Phẫu thuật làm ung thư lan rộng, nên không nên mổ.\"",
+"content": "Theo Bệnh viện Ung bướu Hà Nội, nhiều bệnh nhân lo sợ rằng “lên bàn mổ” sẽ làm giảm tuổi thọ. Một số thậm chí từ chối sinh thiết, lo lắng ung thư sẽ lan sang các vùng khác hoặc trở nên nặng hơn. Thực tế, nhiều nghiên cứu về các loại ung thư khác nhau nhằm cải thiện tỷ lệ chữa khỏi. Phẫu thuật thường chia thành hai nhóm: giảm triệu chứng (chăm sóc giảm nhẹ) và phẫu thuật chữa bệnh. Việc có nên mổ hay không phụ thuộc vào giai đoạn bệnh và các yếu tố khác; bác sĩ sẽ khuyến nghị phương án phù hợp."
+},
+{
+"id": "b",
+"name": "\"Thay thế điều trị y tế?\"",
+"content": "Không ít người, sau khi biết mình mắc ung thư, tránh chăm sóc y tế và tuân theo phác đồ của bác sĩ. Thay vào đó, họ dựa vào lời đồn để sử dụng các thảo dược hoặc thuốc truyền thống chưa rõ nguồn gốc. Điều này vô tình làm lỡ “cửa sổ vàng” điều trị, trì hoãn chăm sóc đúng cách và có thể gây biến chứng nguy hiểm đến tính mạng."
+},
+{
+"id": "c",
+"name": "\"Những hiểu lầm phổ biến về chế độ ăn cho bệnh nhân ung thư?\"",
+"content": "“Không nên nuôi dưỡng quá mức.” “Ăn đường hoặc trứng vịt thụ tinh làm tế bào ung thư phát triển nhanh hơn.” “Nhịn ăn sẽ loại bỏ hoàn toàn tế bào ung thư.”"
+},
+{
+"id": "d",
+"name": "\"Ung thư lây nhiễm.\"",
+"content": "Ung thư là bệnh không lây. Nó không truyền qua máu, quan hệ tình dục, từ mẹ sang con, hoặc tiếp xúc thông thường. Do đó, không có lý do để tránh hay áp dụng các biện pháp phòng ngừa kiểu lây nhiễm với bệnh nhân ung thư."
+},
+{
+"id": "e",
+"name": "\"Đi đám tang làm ung thư lan nhanh hoặc tái phát.\"",
+"content": "Cần nhấn mạnh rằng việc tham dự đám tang không bao giờ khiến tế bào ung thư lan ra hoặc bệnh tái phát."
+},
+{
+"id": "f",
+"name": "\"Sừng tê giác có chữa được ung thư không?\"",
+"content": "Sừng tê giác hoàn toàn không thể chữa được ung thư."
+}
+],
+"sliding_cards_prev": "Trước",
+"sliding_cards_next": "Tiếp"
+}
