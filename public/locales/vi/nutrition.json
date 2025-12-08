@@ -1,0 +1,29 @@
+{
+  "heading": "Dinh dưỡng rất quan trọng. Xem các video dưới đây để tìm hiểu thêm...",
+  "videos": [
+    {
+      "title": "Những suy nghĩ hàng đầu về dinh dưỡng cho bệnh nhân ung thư",
+      "content": [
+        "Ăn uống cân bằng và đầy đủ dinh dưỡng.",
+        "Ăn ba bữa chính và một đến hai bữa phụ hàng ngày (ưu tiên bổ sung sữa hoặc thực phẩm bổ sung dinh dưỡng cho bệnh nhân ung thư).",
+        "Tăng cường protein (thịt, cá, trứng, sữa, đậu) và vitamin/khoáng chất từ trái cây và rau củ.",
+        "Áp dụng chế độ tập luyện phù hợp, như đi bộ 15–30 phút mỗi buổi khoảng năm lần mỗi tuần."
+      ],
+      "videoPrimerDescription": "Xem video tại đây để tìm hiểu thêm về dinh dưỡng.",
+      "videoLink": "https://www.youtube.com/embed/SC6XBghEuRw?si=KPsiLR0MrH1FNDE8"
+    },
+    {
+      "title": "Những suy nghĩ hàng đầu về thực phẩm bệnh nhân ung thư nên ăn",
+      "content": [
+        "Thực phẩm giàu protein: Thịt, cá, trứng, sữa, ngũ cốc và hạt. Bệnh nhân nên ăn thịt trắng, đậu, trứng và sữa thường xuyên.",
+        "Chất béo lành mạnh: Bệnh nhân nên bổ sung dầu hoặc chất béo trong bữa ăn. Dầu tốt gồm dầu ô liu, dầu cải, dầu lạc, dầu đậu nành và dầu cá.",
+        "Carbohydrates: Gạo, mì, bắp, khoai tây, sắn, bún và mì gạo. Bệnh nhân tiểu đường nên ăn ngũ cốc nguyên hạt như gạo lứt, bánh mì nguyên cám và yến mạch.",
+        "Chất xơ: Cần thiết cho tiêu hóa tốt, giảm cholesterol và kiểm soát đường huyết.",
+        "Nước: Cần thiết cho sự sống. Bệnh nhân nên uống khoảng 1,5–2 lít (khoảng 8 cốc) nước mỗi ngày, và nhiều hơn nếu nôn mửa hoặc tiêu chảy.",
+        "Vitamin và khoáng chất: Dù cần với số lượng nhỏ, nhưng rất quan trọng cho hình thành máu, chức năng enzyme, miễn dịch và liền vết thương. Có trong trái cây, rau củ và ngũ cốc nguyên hạt."
+      ],
+      "videoPrimerDescription": "Xem video tại đây để tìm hiểu thêm.",
+      "videoLink": "https://www.youtube.com/embed/5hMr2WtKALQ?si=cm4FhGuTtlrvagld"
+    }
+  ]
+}

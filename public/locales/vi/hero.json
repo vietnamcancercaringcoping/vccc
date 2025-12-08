@@ -1,0 +1,44 @@
+{
+"hero": {
+"supportingCaregivers": {
+"title": "Hỗ trợ Người Chăm Sóc Bệnh Nhân Ung Thư",
+"subtitle": "Một tài nguyên kỹ thuật số được tạo bởi những người chăm sóc bệnh nhân ung thư và các chuyên gia y tế cho những người chăm sóc bệnh nhân ung thư.",
+"button": "Tìm Hiểu Thêm"
+},
+"cancerInfo": {
+"title": "Thông Tin Về Ung Thư",
+"subtitle": "Hiểu biết về các loại ung thư và những hiểu lầm thường gặp.",
+"button": "Tìm Hiểu Thêm"
+},
+"support": {
+"title": "Hỗ Trợ",
+"subtitle": "Nhận hỗ trợ và hướng dẫn trên hành trình của bạn.",
+"button": "Tìm Hiểu Thêm"
+},
+"dailyCare": {
+"title": "Chăm Sóc Hàng Ngày",
+"subtitle": "Tìm hiểu cách quản lý thói quen hàng ngày của bạn và của bệnh nhân.",
+"button": "Tìm Hiểu Thêm"
+},
+"skillsTraining": {
+"title": "Đào Tạo Kỹ Năng",
+"subtitle": "Học hỏi và nâng cao kỹ năng về cách chăm sóc và hỗ trợ bệnh nhân.",
+"button": "Tìm Hiểu Thêm"
+},
+"traditionalMedicine": {
+"title": "Y Học Truyền Thống",
+"subtitle": "Tìm hiểu về ưu và nhược điểm của việc sử dụng y học truyền thống trong chăm sóc bệnh nhân ung thư.",
+"button": "Tìm Hiểu Thêm"
+},
+"nutrition": {
+"title": "Dinh Dưỡng",
+"subtitle": "Tìm hiểu cách hỗ trợ bệnh nhân duy trì chế độ ăn cân bằng khi mắc ung thư.",
+"button": "Tìm Hiểu Thêm"
+},
+"psychSupport": {
+"title": "Hỗ Trợ Tâm Lý",
+"subtitle": "Tìm hiểu về sức khỏe tâm thần của bạn và những người bạn chăm sóc.",
+"button": "Tìm Hiểu Thêm"
+}
+}
+}

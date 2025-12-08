@@ -1,0 +1,44 @@
+{
+"hero": {
+"supportingCaregivers": {
+"title": "Supporting Cancer Caregivers",
+"subtitle": "A digital resource made by cancer caregivers and healthcare professionals for cancer caregivers.",
+"button": "Find Out More"
+},
+"cancerInfo": {
+"title": "Cancer Information",
+"subtitle": "Gain knowledge on cancer types and misconceptions.",
+"button": "Learn More"
+},
+"support": {
+"title": "Support",
+"subtitle": "Get support and guidance on your journey.",
+"button": "Find Out More"
+},
+"dailyCare": {
+"title": "Daily Care",
+"subtitle": "Find out more about managing your daily routine and the daily routine of patients.",
+"button": "Learn More"
+},
+"skillsTraining": {
+"title": "Skills Training",
+"subtitle": "Learn more and gain new skills about how to provide patient care and support.",
+"button": "Find Out More"
+},
+"traditionalMedicine": {
+"title": "Traditional Medicine",
+"subtitle": "Find out more about the advantages and disadvantages of using traditional medicine for cancer care.",
+"button": "Learn More"
+},
+"nutrition": {
+"title": "Nutrition",
+"subtitle": "Learn about how we can support patients in maintaining a balanced diet with a cancer diagnosis.",
+"button": "Find Out More"
+},
+"psychSupport": {
+"title": "Psychological Support",
+"subtitle": "Find out more about your mental well-being and the well-being of the people you care for.",
+"button": "Learn More"
+}
+}
+}

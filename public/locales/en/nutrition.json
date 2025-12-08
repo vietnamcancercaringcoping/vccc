@@ -1,0 +1,29 @@
+{
+  "heading": "Nutrition is important. Watch the videos below to learn more...",
+  "videos": [
+    {
+      "title": "Top Thoughts on Nutrition for Cancer Patients",
+      "content": [
+        "Eat a balanced and adequate diet.",
+        "Have three main meals and one to two snacks daily (preferably including nutritional supplements or milk for cancer patients).",
+        "Increase intake of protein (meat, fish, eggs, milk, beans) and vitamins/minerals from fruits and vegetables.",
+        "Adopt a suitable exercise routine, such as walking 15–30 minutes per session about five times per week."
+      ],
+      "videoPrimerDescription": "Watch the video here to learn more about nutrition.",
+      "videoLink": "https://www.youtube.com/embed/SC6XBghEuRw?si=KPsiLR0MrH1FNDE8"
+    },
+    {
+      "title": "Top Thoughts on What Cancer Patients Should Eat",
+      "content": [
+        "Protein-rich foods: Meat, fish, eggs, milk, grains, and nuts. Patients should regularly eat white meat, beans, eggs, and milk.",
+        "Healthy fats: Patients should include oils or fats in their meals. Good oils include olive oil, canola oil, peanut oil, soybean oil, and fish oil.",
+        "Carbohydrates: Rice, noodles, corn, potatoes, cassava, vermicelli, and rice noodles. Diabetic patients should eat whole grains like brown rice, whole wheat bread, and oats.",
+        "Fiber: Essential for good digestion, reducing cholesterol, and controlling blood sugar.",
+        "Water: Necessary for life. Patients should drink about 1.5–2 liters (around 8 cups) of water daily, and more if experiencing vomiting or diarrhea.",
+        "Vitamins and minerals: Though needed in small amounts, they are vital for blood formation, enzyme function, immunity, and wound healing. Found in fruits, vegetables, and whole grains."
+      ],
+      "videoPrimerDescription": "Watch the video here to learn more.",
+      "videoLink": "https://www.youtube.com/embed/5hMr2WtKALQ?si=cm4FhGuTtlrvagld"
+    }
+  ]
+}

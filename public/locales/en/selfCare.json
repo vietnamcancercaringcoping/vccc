@@ -1,0 +1,35 @@
+{
+  "patterns": {
+    "Coherent Breathing (5–5)": "Coherent Breathing (5–5)",
+    "Box (4–4–4–4)": "Box (4–4–4–4)",
+    "4–7–8": "4–7–8"
+  },
+  "themes": {
+    "Ocean": "Ocean",
+    "Forest": "Forest",
+    "Dawn": "Dawn",
+    "Dusk": "Dusk"
+  },
+  "controls": {
+    "start": "Start",
+    "pause": "Pause",
+    "soundOn": "Sound: On",
+    "soundOff": "Sound: Off",
+    "hideUI": "Hide UI (H)",
+    "showUI": "Show UI"
+  },
+  "sliders": {
+    "intensity": "Intensity",
+    "speed": "Speed",
+    "speedHelp": "(higher = faster cycles)"
+  },
+  "cueLabels": ["Inhale", "Hold", "Exhale", "Hold"],
+  "cueSubs": ["Inhale", "Hold breath", "Exhale", "Hold breath"],
+  "shortcuts": "Shortcuts: Space – start/pause • ←/→ theme • H – hide UI • S – sound",
+  "sounds": {
+    "Ocean": "Island",
+    "Forest": "Forest",
+    "Dawn": "Nature",
+    "Dusk": "Coffee Shop"
+  }
+}

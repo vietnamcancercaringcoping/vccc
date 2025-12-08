@@ -1,0 +1,65 @@
+{
+  "heading": "Đào tạo kỹ năng rất quan trọng trong việc chăm sóc những người bị ảnh hưởng bởi ung thư. Xem các video dưới đây để tìm hiểu về một số kỹ năng bạn có thể cần...",
+  "videos": [
+    {
+      "title": "Những suy nghĩ hàng đầu về vệ sinh răng miệng và cá nhân",
+      "content": [
+        "Khuyến khích chăm sóc miệng nhẹ nhàng bằng bàn chải mềm và dung dịch súc miệng nhẹ để tránh đau hoặc nhiễm trùng.",
+        "Tránh sử dụng nước súc miệng mạnh — thay vào đó dùng dung dịch muối và bicarbonate.",
+        "Hỗ trợ tắm rửa hàng ngày với xà phòng nhẹ và giữ da sạch sẽ, khô ráo.",
+        "Dưỡng ẩm và kiểm tra da thường xuyên để phát hiện đỏ, phát ban hoặc dấu hiệu nhiễm trùng."
+      ],
+      "videoPrimerDescription": "Xem video tại đây để tìm hiểu thêm.",
+      "videoLink": "https://www.youtube.com/embed/jljEnMts5aY?si=wfHxKw7JkRKpxnt5"
+    },
+    {
+      "title": "Những suy nghĩ hàng đầu về chăm sóc da và móng",
+      "content": [
+        "Móng có thể trở nên giòn, vàng và dễ nứt hoặc gãy.",
+        "Da quanh móng có thể sưng và/hoặc đau. Nhiễm trùng móng thường kèm theo sưng, nóng, đỏ và đau ở đầu ngón tay.",
+        "Giữ da sạch sẽ và dưỡng ẩm với các sản phẩm nhẹ, không mùi.",
+        "Bảo vệ khỏi kích ứng — tránh xà phòng mạnh, nước nóng và quần áo chật.",
+        "Cắt móng cẩn thận và giữ sạch để tránh trầy xước hoặc nhiễm trùng.",
+        "Kiểm tra hàng ngày để phát hiện đỏ, bong tróc, hoặc vết thương, và báo cáo bất kỳ vấn đề nào."
+      ],
+      "videoPrimerDescription": "Xem video tại đây để tìm hiểu thêm.",
+      "videoLink": "https://www.youtube.com/embed/Cz3zSeRzXNw?si=ubFDWJvrFtiSHRFI"
+    },
+    {
+      "title": "Những suy nghĩ hàng đầu về việc xoay người và thay đổi tư thế",
+      "content": [
+        "Thay đổi tư thế giúp bệnh nhân hồi phục và duy trì sức khỏe. Nhiều bệnh nhân ung thư ít vận động vì điều trị, do đó xoay và di chuyển rất quan trọng.",
+        "Cần thay đổi tư thế để đảm bảo vận động, giảm áp lực và giảm nguy cơ loét do tì đè.",
+        "Thay đổi tư thế thường xuyên — ít nhất mỗi 2 giờ, hoặc theo chỉ dẫn của nhân viên y tế.",
+        "Sử dụng gối hoặc dụng cụ hỗ trợ để giảm áp lực lên các vùng xương.",
+        "Giữ da khô và mịn để tránh ma sát và vết loét.",
+        "Kiểm tra các vùng tì (gót chân, hông, lưng, khuỷu tay) để phát hiện đỏ hoặc tổn thương."
+      ],
+      "videoPrimerDescription": "Xem video tại đây để tìm hiểu thêm.",
+      "videoLink": "https://www.youtube.com/embed/cC3yrJj_4nE?si=CzKUnad94HXX_KDj"
+    },
+    {
+      "title": "Những suy nghĩ hàng đầu về chăm sóc ống dạ dày",
+      "content": [
+        "Đặt ống mũi-dạ dày/ống dạ dày có thể được chỉ định cho mọi lứa tuổi.",
+        "Giữ khu vực ống sạch và khô, kiểm tra hàng ngày để phát hiện đỏ hoặc rò rỉ.",
+        "Xả ống theo hướng dẫn để tránh tắc nghẽn và đảm bảo lưu thông tốt.",
+        "Cố định ống an toàn để tránh kéo hoặc gập.",
+        "Báo cáo bất kỳ đau, sưng hoặc thay đổi quanh ống cho nhân viên y tế."
+      ],
+      "videoPrimerDescription": "Xem video tại đây để tìm hiểu thêm.",
+      "videoLink": "https://www.youtube.com/embed/iXqEUypgkMI?si=hebozYiekfnK-oMQ"
+    },
+    {
+      "title": "Những suy nghĩ hàng đầu về phục hồi chức năng",
+      "content": [
+        "Khuyến khích hoạt động nhẹ nhàng theo hướng dẫn của đội ngũ chăm sóc để duy trì sức mạnh và khả năng vận động.",
+        "Hỗ trợ tập luyện hàng ngày và giúp đi lại an toàn.",
+        "Khuyến khích tự lập — để người bệnh làm những gì có thể tự thực hiện.",
+        "Theo dõi mệt mỏi hoặc đau và điều chỉnh hoạt động khi cần."
+      ],
+      "videoPrimerDescription": "Xem video tại đây để tìm hiểu thêm.",
+      "videoLink": "https://www.youtube.com/embed/rla75SWuhjg?si=Ftkbqu1_KcWRFodH"
+    }
+  ]
+}

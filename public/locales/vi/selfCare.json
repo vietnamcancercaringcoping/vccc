@@ -1,0 +1,35 @@
+{
+  "patterns": {
+    "Coherent Breathing (5–5)": "Thở Hài Hòa (5–5)",
+    "Box (4–4–4–4)": "Hộp (4–4–4–4)",
+    "4–7–8": "4–7–8"
+  },
+  "themes": {
+    "Ocean": "Đại Dương",
+    "Forest": "Rừng",
+    "Dawn": "Bình Minh",
+    "Dusk": "Hoàng Hôn"
+  },
+  "controls": {
+    "start": "Bắt đầu",
+    "pause": "Tạm dừng",
+    "soundOn": "Âm thanh: Bật",
+    "soundOff": "Âm thanh: Tắt",
+    "hideUI": "Ẩn giao diện (H)",
+    "showUI": "Hiện giao diện"
+  },
+  "sliders": {
+    "intensity": "Cường độ",
+    "speed": "Tốc độ",
+    "speedHelp": "(cao hơn = chu kỳ nhanh hơn)"
+  },
+  "cueLabels": ["Hít vào", "Giữ", "Thở ra", "Giữ"],
+  "cueSubs": ["Hít vào", "Giữ hơi thở", "Thở ra", "Giữ hơi thở"],
+  "shortcuts": "Phím tắt: Space – bắt đầu/tạm dừng • ←/→ chủ đề • H – ẩn UI • S – âm thanh",
+  "sounds": {
+    "Ocean": "Hòn Đảo",
+    "Forest": "Rừng",
+    "Dawn": "Thiên nhiên",
+    "Dusk": "Quán cà phê"
+  }
+}

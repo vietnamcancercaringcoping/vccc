@@ -1,0 +1,39 @@
+{
+  "heading": "Việc tìm kiếm sự hỗ trợ rất quan trọng. Xem các video bên dưới để tìm hiểu thêm...",
+  "videos": [
+    {
+      "title": "Những suy nghĩ hàng đầu để đối phó với chẩn đoán ung thư",
+      "content": [
+        "Bạn có thể cảm thấy bối rối. Hãy dành thời gian để tiếp nhận thông tin.",
+        "Hãy yêu cầu và chấp nhận sự hỗ trợ (từ gia đình, bạn bè và chuyên gia).",
+        "Hãy đặt câu hỏi (và tiếp tục hỏi cho đến khi bạn hiểu).",
+        "Ghi chú hoặc ghi âm (với sự cho phép)."
+      ],
+      "videoPrimerDescription": "Xem video tại đây để tìm hiểu thêm.",
+      "videoLink": "https://www.youtube.com/embed/GMa0VP3MrMo?si=Kx5eWYNTSMQwb92a"
+    },
+    {
+      "title": "Những suy nghĩ hàng đầu để đối phó khi người thân đang điều trị ung thư",
+      "content": [
+        "Hãy làm những ngày điều trị trở nên đặc biệt.",
+        "Hãy yêu cầu và chấp nhận sự hỗ trợ từ gia đình, bạn bè và chuyên gia.",
+        "Hiểu rằng các thành viên khác trong gia đình có thể xử lý bệnh theo cách riêng của họ.",
+        "Chăm sóc bản thân."
+      ],
+      "videoPrimerDescription": "Xem video tại đây để tìm hiểu thêm về phẫu thuật.",
+      "videoLink": "https://www.youtube.com/embed/3H5ww9qQmdQ?si=biU2tz-Xttv20u7X"
+    },
+    {
+      "title": "Những suy nghĩ hàng đầu về điều trị ung thư",
+      "content": [
+        "Hóa trị điều trị ung thư bằng các loại thuốc độc tế bào để tiêu diệt tế bào ung thư.",
+        "Bạn có thể nhận nhiều hơn một loại thuốc; điều này gọi là hóa trị kết hợp.",
+        "Các loại thuốc hoạt động cùng nhau để tiêu diệt nhiều tế bào ung thư hơn.",
+        "Xạ trị sử dụng bức xạ ion hóa năng lượng cao để điều trị ung thư.",
+        "Đây là phương pháp điều trị tại chỗ (khu vực) và là một trong những phương pháp điều trị chính của ung thư."
+      ],
+      "videoPrimerDescription": "Xem video tại đây để tìm hiểu thêm về xạ trị.",
+      "videoLink": "https://www.youtube.com/embed/VM7EAGSw4d8?si=pi0R61wZjYSY_0m0"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "heading": "Những người chăm sóc chia sẻ rằng chăm sóc hàng ngày cho bệnh nhân ung thư là một phần quan trọng trong cuộc sống của họ. Xem các video bên dưới để tìm hiểu thêm...",
+  "videos": [
+    {
+      "title": "Những suy nghĩ hàng đầu về vai trò của người chăm sóc",
+      "contentList": [
+        "Người chăm sóc có thể giúp đỡ theo nhiều cách, bao gồm chăm sóc y tế, chăm sóc cơ bản hàng ngày và hỗ trợ tinh thần, xã hội.",
+        "Người chăm sóc có thể giúp đưa bệnh nhân đi khám, tìm hỗ trợ y tế, nấu ăn, giúp đỡ trong các hoạt động hàng ngày và hỗ trợ bệnh nhân về các thách thức tinh thần như lo âu và trầm cảm.",
+        "Sự động viên và khích lệ từ người chăm sóc giúp bệnh nhân tuân thủ điều trị, chế độ ăn và nghỉ ngơi đúng cách.",
+        "Làm người chăm sóc cho ai đó bị ung thư có thể ảnh hưởng đến cuộc sống của bạn theo nhiều cách.",
+        "Đôi khi dễ bỏ qua nhu cầu bản thân khi chăm sóc người thân, và sức khỏe của bạn có thể bị ảnh hưởng."
+      ],
+      "videoPrimerDescription": "Xem video tại đây để tìm hiểu thêm về vai trò của người chăm sóc.",
+      "videoLink": "https://www.youtube.com/embed/Jvn2tn65eew?si=WpX4g6glSW6DKEfv"
+    },
+    {
+      "title": "Những suy nghĩ hàng đầu để đối phó khi người thân sống cùng ung thư",
+      "contentList": [
+        "Ăn chế độ ăn lành mạnh.",
+        "Dành thời gian tập thể dục.",
+        "Dành thời gian cho bản thân.",
+        "Nói chuyện với ai đó có thể hỗ trợ bạn về cảm giác thực sự của bạn."
+      ],
+      "videoPrimerDescription": "Xem video tại đây để tìm hiểu thêm về một ngày trong cuộc sống của người chăm sóc.",
+      "videoLink": "https://www.youtube.com/embed/GNnJVvdjCVE?si=C05DvxgAaJozVgjF"
+    },
+    {
+      "title": "Những suy nghĩ về cuộc sống sau khi chăm sóc",
+      "contentList": [
+        "Dành thời gian nghỉ ngơi.",
+        "Nói về cảm giác của bạn (bạn bè, gia đình, dịch vụ hỗ trợ ung thư).",
+        "Chăm sóc sức khỏe của bản thân.",
+        "Tận hưởng cuộc sống và hướng về phía trước."
+      ],
+      "videoPrimerDescription": "Xem video tại đây để tìm hiểu thêm về cuộc sống của người sống sót sau ung thư.",
+      "videoLink": "https://www.youtube.com/embed/UfrngSFYVHs?si=XuTui6AWiPf7FknC"
+    }
+  ]
+}
