@@ -78,8 +78,6 @@ export default function Cancer() {
     const container = bodyRef.current;
     if (!container) return;
 
-    // ... (THREE.js and WebGL setup remains the same) ...
-
     // scene, camera, renderer setup
     const scene = new THREE.Scene();
     const camera = new THREE.PerspectiveCamera(45, container.clientWidth / container.clientHeight, 0.1, 100);
@@ -257,7 +255,7 @@ export default function Cancer() {
       });
       if (renderer.domElement.parentNode === container) container.removeChild(renderer.domElement);
     };
-  }, [t]); // Added 't' as dependency to ensure THREE.js setup can access latest translations if needed
+  }, [t]); 
 
   // reload model when sex changes
   useEffect(() => {
@@ -266,7 +264,6 @@ export default function Cancer() {
     loadModelRef.current?.(sex);
   }, [sex]);
 
-  // === Instruments viewer ===
   useEffect(() => {
     const container = instRef.current
     if (!container) return
@@ -410,8 +407,6 @@ export default function Cancer() {
     loadInstRef.current?.(inst)
   }, [inst])
 
-
-  // --- RENDER FUNCTION (WITH I18N IMPLEMENTATION) ---
   return (
 
     <section className="section">
