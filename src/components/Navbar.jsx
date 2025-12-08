@@ -1,5 +1,7 @@
 import { Link, NavLink, useLocation } from 'react-router-dom'
 import { useEffect, useRef, useState } from 'react'
+import { useTranslation } from "react-i18next";
+import i18n from '../i18n';
 
 function useTheme() {
   const getInitial = () => {
@@ -17,6 +19,10 @@ function useTheme() {
 }
 
 export default function Navbar() {
+
+  const { t } = useTranslation("navbar");
+  const changeLang = (lng) => i18n.changeLanguage(lng);
+
   const [open, setOpen] = useState(false)
   const [openDD, setOpenDD] = useState(false)
   const location = useLocation()
@@ -58,7 +64,7 @@ export default function Navbar() {
     <header className="nav">
       <div className="container nav-inner">
         <div className="brand">
-          <Link to="/">Chăm Sóc Bệnh Nhân Ung Thư</Link>
+          <Link to="/">{t("appTitle")}</Link>
         </div>
 
         {/* Hamburger (mobile) */}
@@ -82,12 +88,12 @@ export default function Navbar() {
           className={`menu ${open ? 'open' : ''}`}
           aria-label="Main"
         >
-          <NavLink className="navLinks" to="/cancer" style={linkStyle} onClick={() => { setOpen(false); setOpenDD(false); }}>KNOWLEDGE</NavLink>
-          <NavLink className="navLinks" to="/seekingSupport" style={linkStyle} onClick={() => { setOpen(false); setOpenDD(false); }}>SEEKING SUPPORT</NavLink>
-          <NavLink className="navLinks" to="/dailyCare" style={linkStyle} onClick={() => { setOpen(false); setOpenDD(false); }}>DAILY CARE</NavLink>
-          <NavLink className="navLinks" to="/skillsTraining" style={linkStyle} onClick={() => { setOpen(false); setOpenDD(false); }}>SKILLS TRAINING</NavLink>
-          <NavLink className="navLinks" to="/traditionalMedicine" style={linkStyle} onClick={() => { setOpen(false); setOpenDD(false); }}>TRADITIONAL MEDICINE</NavLink>
-          <NavLink className="navLinks" to="/nutrition" style={linkStyle} onClick={() => { setOpen(false); setOpenDD(false); }}>NUTRITION</NavLink>
+          <NavLink className="navLinks" to="/cancer" style={linkStyle} onClick={() => { setOpen(false); setOpenDD(false); }}>{t("knowledge")}</NavLink>
+          <NavLink className="navLinks" to="/seekingSupport" style={linkStyle} onClick={() => { setOpen(false); setOpenDD(false); }}>{t("seekingSupport")}</NavLink>
+          <NavLink className="navLinks" to="/dailyCare" style={linkStyle} onClick={() => { setOpen(false); setOpenDD(false); }}>{t("dailyCare")}</NavLink>
+          <NavLink className="navLinks" to="/skillsTraining" style={linkStyle} onClick={() => { setOpen(false); setOpenDD(false); }}>{t("skillsTraining")}</NavLink>
+          <NavLink className="navLinks" to="/traditionalMedicine" style={linkStyle} onClick={() => { setOpen(false); setOpenDD(false); }}>{t("traditionalMedicine")}</NavLink>
+          <NavLink className="navLinks" to="/nutrition" style={linkStyle} onClick={() => { setOpen(false); setOpenDD(false); }}>{t("nutrition")}</NavLink>
 
           {/* Psychological Support dropdown */}
           <div
@@ -103,7 +109,7 @@ export default function Navbar() {
               onClick={() => setOpenDD(v => !v)}
               style={psychologicalActivity}
             >
-              PSYCHOLOGICAL SUPPORT ▾
+              {t("psychologicalSupport")} ▾
             </button>
             <div
               id="knowledge-submenu"
@@ -111,10 +117,32 @@ export default function Navbar() {
               ref={ddRef}
               className="submenu"
             >
-              <NavLink role="menuitem" to="/selfCare" className="submenu-item" onClick={() => { setOpen(false); setOpenDD(false); }}>BREATHING EXERCISES</NavLink>
-              <NavLink role="menuitem" to="/psycInfo" className="submenu-item" onClick={() => { setOpen(false); setOpenDD(false); }}>INFORMATION ON PSYCHOLOGICAL NEEDS</NavLink>
+              <NavLink role="menuitem" to="/selfCare" className="submenu-item" onClick={() => { setOpen(false); setOpenDD(false); }}>{t("breathingExercises")}</NavLink>
+              <NavLink role="menuitem" to="/psycInfo" className="submenu-item" onClick={() => { setOpen(false); setOpenDD(false); }}>{t("psychologicalNeeds")}</NavLink>
             </div>
           </div>
+
+
+
+
+          <div className="lang-switcher">
+            <button
+              onClick={() => changeLang('en')}
+              className={`lang-btn ${i18n.language === 'en' ? 'active' : ''}`}
+            >
+              EN
+            </button>
+
+            <button
+              onClick={() => changeLang('vi')}
+              className={`lang-btn ${i18n.language === 'vi' ? 'active' : ''}`}
+            >
+              VI
+            </button>
+          </div>
+
+
+
         </nav>
       </div>
     </header>

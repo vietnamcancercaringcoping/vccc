@@ -12,6 +12,7 @@ import Footer from './components/Footer.jsx';
 import ThemeFab from './components/ThemeFab.jsx';
 import PsycInfo from './components/PsycInfo.jsx';
 import About from './components/About.jsx';
+import "./i18n";
 
 export default function App() {
   return (

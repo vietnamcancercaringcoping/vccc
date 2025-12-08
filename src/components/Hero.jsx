@@ -1,6 +1,8 @@
 import Carousel from "./Carousel.jsx";
+import { useTranslation } from "react-i18next";
 
 export default function Hero() {
+  const { t } = useTranslation();
   const base = import.meta.env.BASE_URL || '/'; // to work locally and on GitHub
   const launch_slides = [
     {
@@ -67,7 +69,7 @@ export default function Hero() {
 
 
   return (
-
+    
     <div
       className="hero-section"
     >

@@ -179,7 +179,7 @@ a:hover {
 }
 
 /* mobile menu */
-@media (max-width: 768px) {
+@media (max-width: 1136px) {
   .hamburger {
     display: inline-block;
   }
@@ -473,7 +473,7 @@ a:hover {
   color: var(--text);
 }
 
-@media (max-width: 768px) {
+@media (max-width: 1136px) {
   .dropdown { width: 100%; }
   .dropdown-trigger { width: 100%; text-align: left; }
   .submenu {
@@ -693,4 +693,41 @@ a:hover {
 
 .dot.active {
   background: white;
+}
+
+
+/* language switcher */
+/* language switcher */
+.lang-switcher {
+  display: inline-flex;
+  align-items: center;
+  gap: .35rem;
+  margin-left: .5rem;
+}
+
+.lang-btn {
+  background: var(--card);
+  color: var(--muted);
+  border: 1px solid var(--border);
+  padding: .3rem .55rem;
+  font-size: .82rem;
+  border-radius: var(--radius-pill);
+  cursor: pointer;
+  transition: background .15s ease, color .15s ease, border-color .15s ease;
+}
+
+/* hover + focus */
+.lang-btn:hover,
+.lang-btn:focus-visible {
+  background: color-mix(in oklab, var(--accent-soft) 40%, transparent);
+  color: var(--text);
+  border-color: var(--accent-soft);
+}
+
+/* active / selected language */
+.lang-btn.active {
+  background: var(--accent);
+  color: #ffffff;
+  border-color: color-mix(in oklab, var(--accent) 70%, black);
+  font-weight: 600;
 }
